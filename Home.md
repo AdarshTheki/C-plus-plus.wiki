@@ -2,7 +2,9 @@
 
 There are **95 keywords** in **C++**, of which around **30** are not-available in the **C** Language.
 ```c++
-int, long, break, void, auto, return, case, char, const, continue, default, do, double, else, enum, extern, float, for, goto, if, long, register, short, signed, sizeof, static, struct, switch, typedef, union, unsigned, volatile, while. 
+int, long, break, void, auto, return, case, char, const, continue, default, 
+do, double, else, enum, extern, float, for, goto, if, long, register, short, 
+signed, sizeof, static, struct, switch, typedef, union, unsigned, volatile, while. 
 ```
 
 ## 1 - DataType:
